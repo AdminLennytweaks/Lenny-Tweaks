@@ -1,6 +1,6 @@
-version=4.4
+version=4.5
 link=https://github.com/AdminLennytweaks/Lenny-Tweaks
-text=Neu: Fortnite-Grafik mit Automatik und Updates direkt in der App mit Fortschrittsbalken
-datei=https://github.com/AdminLennytweaks/Lenny-Tweaks/releases/download/v4.4/LennyTweaks.exe
-groesse=332288
-signatur=ToEWCAbaJYXyU8oeWahjXjswLDPrFDKkeLkydvzwFD/AYzGRsscDdzm94JzQ7nAdyRRKyW6so+gJNP/6ddtm9w==
+text=Neu: Eigenes Logo, gestreckte Auflösung (1440, 1550, 1720 x 1080) und Farbfilter mit Gelbton auf der Fortnite-Seite
+datei=https://github.com/AdminLennytweaks/Lenny-Tweaks/releases/download/v4.5/LennyTweaks.exe
+groesse=527360
+signatur=QlRL9KAyTYE1S1ZCC0jext8ZPu61izxnokLUeQ6hRzodtSRCq6UBDKtPPIqWr1yOGJAA284Vf6w6BXBJYDquOg==
