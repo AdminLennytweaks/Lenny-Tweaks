@@ -1,3 +1,6 @@
-version=4.3
+version=4.4
 link=https://github.com/AdminLennytweaks/Lenny-Tweaks
-text=Neu: Update-Hinweis in der App
+text=Neu: Fortnite-Grafik mit Automatik und Updates direkt in der App mit Fortschrittsbalken
+datei=https://github.com/AdminLennytweaks/Lenny-Tweaks/releases/download/v4.4/LennyTweaks.exe
+groesse=332288
+signatur=ToEWCAbaJYXyU8oeWahjXjswLDPrFDKkeLkydvzwFD/AYzGRsscDdzm94JzQ7nAdyRRKyW6so+gJNP/6ddtm9w==
